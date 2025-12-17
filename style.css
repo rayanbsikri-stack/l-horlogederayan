@@ -1,0 +1,90 @@
+/* ===== Fond carte du monde ===== */
+body {
+  margin: 0;
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+    url("https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg");
+  background-size: cover;
+  background-position: center;
+  font-family: Impact, Arial Black, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* ===== Titre Marvel ===== */
+.title {
+  font-size: 64px;
+  color: #ff0000;
+  margin-bottom: 40px;
+  letter-spacing: 6px;
+  text-shadow:
+    4px 4px 0 #000,
+    8px 8px 0 #fff;
+}
+
+/* ===== Conteneur ===== */
+.container {
+  display: flex;
+  gap: 40px;
+}
+
+/* ===== Carte générale ===== */
+.card {
+  position: relative;
+  width: 280px;
+  height: 200px;
+  border: 5px solid white;
+  border-radius: 20px;
+  overflow: hidden;
+  transform: skew(-2deg);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Drapeaux en arrière-plan ===== */
+.france {
+  background: url("https://flagcdn.com/w640/fr.png") center/cover;
+}
+
+.algerie {
+  background: url("https://flagcdn.com/w640/dz.png") center/cover;
+}
+
+.japon {
+  background: url("https://flagcdn.com/w640/jp.png") center/cover;
+}
+
+/* ===== Overlay sombre ===== */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+/* ===== Nom du pays ===== */
+.country {
+  position: relative;
+  font-size: 28px;
+  letter-spacing: 3px;
+  z-index: 2;
+  text-shadow: 3px 3px 0 #000;
+}
+
+/* ===== Heure ===== */
+.time {
+  position: relative;
+  margin-top: 15px;
+  font-size: 40px;
+  color: #ffff00;
+  z-index: 2;
+  text-shadow:
+    3px 3px 0 #000,
+    6px 6px 0 #ff0000;
+}
